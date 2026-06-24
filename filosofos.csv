@@ -1,61 +1,62 @@
 Identificador,Nome,Ano de nascimento,Principais Ideias,Livro mais conhecido
-1,Tales de Mileto,-624,A água como princípio de tudo (Arkhé),Fragmentos
-2,Anaximandro,-610,O Ápeiron (o infinito ou ilimitado) como origem,Sobre a Natureza
-3,Anaxímenes,-585,O ar como princípio de todas as coisas,Sobre a Natureza
-4,Pitágoras,-570,"Tudo é número, transmigração da alma",Versos de Ouro
-5,Heráclito,-535,"O fluxo constante, o devir, o fogo",Sobre a Natureza
-6,Parmênides,-515,"O ser é imutável e único, ilusão do movimento",Sobre a Natureza
-7,Anaxágoras,-500,"Sementes de todas as coisas, o Nous (Mente)",Sobre a Natureza
-8,Empédocles,-490,"Os quatro elementos fundamentais (terra, água, ar, fogo)",Poema Purificações
-9,Protágoras,-490,O homem é a medida de todas as coisas (Relativismo),Sobre a Verdade
-10,Sócrates,-470,"Ironia, maiêutica, 'só sei que nada sei'",Nenhum escrito (registrado por Platão)
-11,Demócrito,-460,"Teoria do atomismo, o universo composto por átomos e vácuo",Pequeno Sistema do Mundo
-12,Gorgias,-483,"Niilismo, o nada existe, retórica como persuasão",Sobre o Não-Ser ou Sobre a Natureza
-13,Antístenes,-445,"Fundação do Cinismo, vida virtuosa em harmonia com a natureza",Diálogos
-14,Platão,-427,"Teoria das Ideias, o Mito da Caverna",A República
-15,Diógenes de Sinope,-412,"Cinismo radical, autossuficiência extrema, rejeição de convenções",Fragmentos
-16,Aristóteles,-384,"Silogismo, motor imóvel, ética do meio-termo, hilemorfismo",Ética a Nicômaco
-17,Epicuro,-341,"Epicurismo, a busca pelo prazer moderado (ataraxia)",Carta a Meneceu
-18,Zenão de Cício,-334,"Fundação do Estoicismo, viver de acordo com a razão",A República (Estóica)
-19,Pirro de Élis,-360,"Fundação do Ceticismo Pirrônico, suspensão do juízo (epoché)",Nenhum escrito
-20,Cícero,-106,"Humanismo, ecletismo filosófico, estoicismo político",Dos Deveres
-21,Sêneca,-4,"Estoicismo imperial, controle das paixões, brevidade da vida",Cartas de um Estoico
-22,Epicteto,50,Focar apenas no que está sob nosso controle,Manual de Epicteto
-23,Marco Aurélio,121,"Meditações estoicas, dever, impermanência do mundo",Meditações
-24,Plotino,204,"Neoplatonismo, emanação do 'Uno'",Enéadas
-25,Santo Agostinho,354,"Livre-arbítrio, Patrística, tempo como criação divina",Confissões
-26,Boécio,477,"Filosofia escolástica primitiva, roda da fortuna",A Consolação da Filosofia
-27,Avicena,980,"Filosofia islâmica, argumento do homem suspenso",O Livro da Cura
-28,Anselmo de Cantuária,1033,Argumento ontológico para a existência de Deus,Proslogion
-29,Averróis,1126,"Unidade do intelecto, separação entre filosofia e religião",Incoerência da Incoerência
-30,Maimônides,1138,"Teologia negativa, harmonização da fé judaica com Aristóteles",Guia dos Perplexos
-31,São Tomás de Aquino,1225,"Escolástica, as Cinco Vias da existência de Deus",Suma Teológica
-32,Guilherme de Ockham,1287,"Navalha de Ockham (princípio da parcimônia), nominalismo",Suma de Lógica
-33,Nicolau Maquiavel,1469,"Realismo político, os fins justificam os meios (atribuído)",O Príncipe
-34,Francis Bacon,1561,"Empirismo, método científico, teoria dos ídolos",Novum Organum
-35,Thomas Hobbes,1588,"Contratualismo, estado de natureza ('o homem é o lobo do homem')",Leviatã
-36,René Descartes,1596,"Racionalismo, dúvida metódica, 'penso, logo existo'",Discurso do Método
-37,Baruch Spinoza,1632,"Panteísmo ('Deus ou a Natureza'), monismo",Ética
-38,John Locke,1632,"Empirismo, tábula rasa, direitos naturais",Ensaio sobre o Entendimento Humano
-39,Gottfried Wilhelm Leibniz,1646,"Monadologia, o melhor dos mundos possíveis",Monadologia
-40,Montesquieu,1689,"Separação dos três poderes (Executivo, Legislativo, Judiciário)",Do Espírito das Leis
-41,Voltaire,1694,"Iluminismo, liberdade de expressão, tolerância religiosa","Cândido, ou O Otimismo"
-42,David Hume,1711,"Ceticismo radical, problema da indução, empirismo",Tratado da Natureza Humana
-43,Jean-Jacques Rousseau,1712,"Bom selvagem, vontade geral, contratualismo",Do Contrato Social
-44,Immanuel Kant,1724,"Imperativo categórico, criticismo, idealismo transcendental",Crítica da Razão Pura
-45,Georg Wilhelm Friedrich Hegel,1770,"Dialética idealista (tese, antítese, síntese), o Absoluto",Fenomenologia do Espírito
-46,Arthur Schopenhauer,1788,"Pessimismo filosófico, o mundo como Vontade e Representação",O Mundo como Vontade e Representação
-47,Auguste Comte,1798,"Positivismo, lei dos três estados",Curso de Filosofia Positiva
-48,John Stuart Mill,1806,"Utilitarismo, princípio do dano, defesa da liberdade",Sobre a Liberdade
-49,Søren Kierkegaard,1813,"Pai do Existencialismo, o salto da fé, angústia",Temor e Tremor
-50,Karl Marx,1818,"Materialismo histórico, mais-valia, luta de classes",O Capital
-51,Friedrich Nietzsche,1844,"Nihilismo, Ubermensch (Além-do-Homem), vontade de poder",Assim Falou Zarandustra
-52,Sigmund Freud,1856,"Inconsciente, psicanálise, id, ego e superego",A Interpretação dos Sonhos
-53,Edmund Husserl,1859,"Fundação da Fenomenologia, intencionalidade",Ideias para uma Fenomenologia Pura
-54,Bertrand Russell,1872,"Filosofia analítica, atomismo lógico, paradoxo de Russell",Principia Mathematica
-55,Ludwig Wittgenstein,1889,"Filosofia da linguagem, jogos de linguagem",Tractatus Logico-Philosophicus
-56,Martin Heidegger,1889,"Dasein (ser-no-mundo), a questão do Ser",Ser e Tempo
-57,Walter Benjamin,1892,"Teoria crítica, perda da aura na obra de arte",A Obra de Arte na Era de Sua Reprodutibilidade Técnica
-58,Jean-Paul Sartre,1905,"Existencialismo, 'a existência precede a essência', liberdade",O Ser e o Nada
-59,Hannah Arendt,1906,"A banalidade do mal, a condição humana, totalitarismo",As Origens do Totalitarismo
-60,Michel Foucault,1926,"Biopolítica, microfísica do poder, arqueologia do saber",Vigiar e Punir
+1,"Tales de Mileto",-624,"A água como princípio de tudo (Arkhé)","Fragmentos"
+2,"Anaximandro",-610,"O Ápeiron (o infinito ou ilimitado) como origem","Sobre a Natureza"
+3,"Anaxímenes",-585,"O ar como princípio de todas as coisas","Sobre a Natureza"
+4,"Pitágoras",-570,"Tudo é número, transmigração da alma","Versos de Ouro"
+5,"Heráclito",-535,"O fluxo constante, o devir, o fogo","Sobre a Natureza"
+6,"Parmênides",-515,"O ser é imutável e único, ilusão do movimento","Sobre a Natureza"
+7,"Anaxágoras",-500,"Sementes de todas as coisas, o Nous (Mente)","Sobre a Natureza"
+8,"Empédocles",-490,"Os quatro elementos fundamentais (terra, água, ar, fogo)","Poema Purificações"
+9,"Protágoras",-490,"O homem é a medida de todas as coisas (Relativismo)","Sobre a Verdade"
+10,"Sócrates",-470,"Ironia, maiêutica, 'só sei que nada sei'","Nenhum escrito (registrado por Platão)"
+11,"Demócrito",-460,"Teoria do atomismo, o universo composto por átomos e vácuo","Pequeno Sistema do Mundo"
+12,"Gorgias",-483,"Niilismo, o nada existe, retórica como persuasão","Sobre o Não-Ser ou Sobre a Natureza"
+13,"Antístenes",-445,"Fundação do Cinismo, vida virtuosa em harmonia com a natureza","Diálogos"
+14,"Platão",-427,"Teoria das Ideias, o Mito da Caverna","A República"
+15,"Diógenes de Sinope",-412,"Cinismo radical, autossuficiência extrema, rejeição de convenções","Fragmentos"
+16,"Aristóteles",-384,"Silogismo, motor imóvel, ética do meio-termo, hilemorfismo","Ética a Nicômaco"
+17,"Epicuro",-341,"Epicurismo, a busca pelo prazer moderado (ataraxia)","Carta a Meneceu"
+18,"Zenão de Cício",-334,"Fundação do Estoicismo, viver de acordo com a razão","A República (Estóica)"
+19,"Pirro de Élis",-360,"Fundação do Ceticismo Pirrônico, suspensão do juízo (epoché)","Nenhum escrito"
+20,"Cícero",-106,"Humanismo, ecletismo filosófico, estoicismo político","Dos Deveres"
+21,"Sêneca",-4,"Estoicismo imperial, controle das paixões, brevidade da vida","Cartas de um Estoico"
+22,"Epicteto",50,"Focar apenas no que está sob nosso controle","Manual de Epicteto"
+23,"Marco Aurélio",121,"Meditações estoicas, dever, impermanência do mundo","Meditações"
+24,"Plotino",204,"Neoplatonismo, emanação do 'Uno'","Enéadas"
+25,"Santo Agostinho",354,"Livre-arbítrio, Patrística, tempo como criação divina","Confissões"
+26,"Boécio",477,"Filosofia escolástica primitiva, roda da fortuna","A Consolação da Filosofia"
+27,"Avicena",980,"Filosofia islâmica, argumento do homem suspenso","O Livro da Cura"
+28,"Anselmo de Cantuária",1033,"Argumento ontológico para a existência de Deus","Proslogion"
+29,"Averróis",1126,"Unidade do intelecto, separação entre filosofia e religião","Incoerência da Incoerência"
+30,"Maimônides",1138,"Teologia negativa, harmonização da fé judaica com Aristóteles","Guia dos Perplexos"
+31,"São Tomás de Aquino",1225,"Escolástica, as Cinco Vias da existência de Deus","Suma Teológica"
+32,"Guilherme de Ockham",1287,"Navalha de Ockham (princípio da parcimônia), nominalismo","Suma de Lógica"
+33,"Nicolau Maquiavel",1469,"Realismo político, os fins justificam os meios (atribuído)","O Príncipe"
+34,"Francis Bacon",1561,"Empirismo, método científico, teoria dos ídolos","Novum Organum"
+35,"Thomas Hobbes",1588,"Contratualismo, estado de natureza ('o homem é o lobo do homem')","Leviatã"
+36,"René Descartes",1596,"Racionalismo, dúvida metódica, 'penso, logo existo'","Discurso do Método"
+37,"Baruch Spinoza",1632,"Panteísmo ('Deus ou a Natureza'), monismo","Ética"
+38,"John Locke",1632,"Empirismo, tábula rasa, direitos naturais","Ensaio sobre o Entendimento Humano"
+39,"Gottfried Wilhelm Leibniz",1646,"Monadologia, o melhor dos mundos possíveis","Monadologia"
+40,"Montesquieu",1689,"Separação dos três poderes (Executivo, Legislativo, Judiciário)","Do Espírito das Leis"
+41,"Voltaire",1694,"Iluminismo, liberdade de expressão, tolerância religiosa","Cândido, ou O Otimismo"
+42,"David Hume",1711,"Ceticismo radical, problema da indução, empirismo","Tratado da Natureza Humana"
+43,"Jean-Jacques Rousseau",1712,"Bom selvagem, vontade geral, contratualismo","Do Contrato Social"
+44,"Immanuel Kant",1724,"Imperativo categórico, criticismo, idealismo transcendental","Crítica da Razão Pura"
+45,"Georg Wilhelm Friedrich Hegel",1770,"Dialética idealista (tese, antítese, síntese), o Absoluto","Fenomenologia do Espírito"
+46,"Arthur Schopenhauer",1788,"Pessimismo filosófico, o mundo como Vontade e Representação","O Mundo como Vontade e Representação"
+47,"Auguste Comte",1798,"Positivismo, lei dos três estados","Curso de Filosofia Positiva"
+48,"John Stuart Mill",1806,"Utilitarismo, princípio do dano, defesa da liberdade","Sobre a Liberdade"
+49,"Søren Kierkegaard",1813,"Pai do Existencialismo, o salto da fé, angústia","Temor e Tremor"
+50,"Karl Marx",1818,"Materialismo histórico, mais-valia, luta de classes","O Capital"
+51,"Friedrich Nietzsche",1844,"Nihilismo, Ubermensch (Além-do-Homem), vontade de poder","Assim Falou Zarandustra"
+52,"Sigmund Freud",1856,"Inconsciente, psicanálise, id, ego e superego","A Interpretação dos Sonhos"
+53,"Edmund Husserl",1859,"Fundação da Fenomenologia, intencionalidade","Ideias para uma Fenomenologia Pura"
+54,"Bertrand Russell",1872,"Filosofia analítica, atomismo lógico, paradoxo de Russell","Principia Mathematica"
+55,"Ludwig Wittgenstein",1889,"Filosofia da linguagem, jogos de linguagem","Tractatus Logico-Philosophicus"
+56,"Martin Heidegger",1889,"Dasein (ser-no-mundo), a questão do Ser","Ser e Tempo"
+57,"Walter Benjamin",1892,"Teoria crítica, perda da aura na obra de arte","A Obra de Arte na Era de Sua Reprodutibilidade Técnica"
+58,"Jean-Paul Sartre",1905,"Existencialismo, 'a existência precede a essência', liberdade","O Ser e o Nada"
+59,"Hannah Arendt",1906,"A banalidade do mal, a condição humana, totalitarismo","As Origens do Totalitarismo"
+60,"Michel Foucault",1926,"Biopolítica, microfísica do poder, arqueologia do saber","Vigiar e Punir"
+61,"Carlos Henrique Pereira",2007,"O que aprendi lendo Hamlet aprenderia indo no carnapuca","O desconhecido"

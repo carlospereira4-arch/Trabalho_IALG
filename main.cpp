@@ -1,54 +1,92 @@
 #include <iostream>
-#include <fstream> 
-#include <sstream>
-#include <string>
+#include "functions.h"
 
 using namespace std;
 
-int main(){
-    //  Abrir arquivo para leitura (ifstream)
-    ifstream arquivoOrigem("filosofos.csv");
-    if (!arquivoOrigem.is_open()) {
-        cerr << "Erro ao abrir o arquivo de origem!" << endl;
-        return 1;
-    }
+int main() {
+    int capacidade = 60; // Capacidade inicial condizente com a lista de 60 filósofos
+    int tamanho = 0;
+    Filosofo* bancoDados = inicializarVetor(capacidade);
 
-    // Abrir arquivo para escrita (ofstream)
-    ofstream arquivoDestino("filosofos.csv");
-    if (!arquivoDestino.is_open()) {
-        cerr << "Erro ao abrir o arquivo de destino!" << endl;
-        arquivoOrigem.close();
-        return 1;
-    }
+    // Carrega os 60 filósofos gerados previamente do arquivo CSV
+    carregarCSV("filosofos.csv", bancoDados, tamanho, capacidade);
 
-    string linha;
-    
-    // Ler linha por linha
-    while (getline(arquivoOrigem, linha)) {
-        stringstream ss(linha);
-        string celula;
-        string linhaModificada = "";
+    int opcao = 0;
+    while (opcao != 9) {
+        cout << "\n====== SISTEMA DE CADASTRO: FILOSOFOS ======\n";
+        cout << "1. Listar todos os filosofos ativos\n";
+        cout << "2. Inserir novo filosofo\n";
+        cout << "3. Remover filosofo (Logica)\n";
+        cout << "4. Remover filosofo (Fisica)\n";
+        cout << "5. Buscar filosofo por ID (Iterativa)\n";
+        cout << "6. Buscar filosofo por Nome (Recursiva)\n";
+        cout << "7. Ordenar por ID (Insertion Sort)\n";
+        cout << "8. Ordenar por Nome (Selection Sort)\n";
+        cout << "9. Salvar e Sair\n";
+        cout << "Escolha uma opcao: ";
+        cin >> opcao;
 
-        // Ler cada célula separada por vírgula
-        while (getline(ss, celula, ',')) {
-            // Processamento do dado (Exemplo: apenas copiando a célula)
-            linhaModificada += celula + ",";
+        if (cin.fail()) {
+            cin.clear();
+            cin.ignore(10000, '\n');
+            cout << "Opcao invalida. Tente novamente.\n";
+            continue;
         }
 
-        // Remover a última vírgula adicionada no loop
-        if (!linhaModificada.empty()) {
-            linhaModificada.pop_back();
+        switch (opcao) {
+            case 1:
+                int subOpcao;
+                cout << "1. Exibir tudo | 2. Apenas os nascidos A.C.: ";
+                cin >> subOpcao;
+                if (subOpcao == 2) imprimirAntesDeCristo(bancoDados, tamanho);
+                else imprimirTodos(bancoDados, tamanho);
+                break;
+            case 2:
+                inserirFilosofo(bancoDados, tamanho, capacidade);
+                break;
+            case 3:
+                removerFilosofoLogico(bancoDados, tamanho);
+                break;
+            case 4:
+                removerFilosofoFisico(bancoDados, tamanho);
+                break;
+            case 5: {
+                int id;
+                cout << "Digite o ID para busca: ";
+                cin >> id;
+                int idx = buscaIterativaPorID(bancoDados, tamanho, id);
+                if (idx != -1) {
+                    cout << "Encontrado! Nome: " << bancoDados[idx].nome << " | Obra: " << bancoDados[idx].livroMaisConhecido << endl;
+                } else cout << "Filosofo nao encontrado ou inativo.\n";
+                break;
+            }
+            case 6: {
+                string nome;
+                cout << "Digite o nome exato para busca: ";
+                cin.ignore();
+                getline(cin, nome);
+                int idx = buscaRecursivaPorNome(bancoDados, 0, tamanho - 1, nome);
+                if (idx != -1) {
+                    cout << "Encontrado em profundidade! ID: " << bancoDados[idx].identificador << " | Ideia: " << bancoDados[idx].principaisIdeias << endl;
+                } else cout << "Filosofo nao encontrado.\n";
+                break;
+            }
+            case 7:
+                ordenacaoInsertionSortID(bancoDados, tamanho);
+                break;
+            case 8:
+                ordenacaoSelectionSortNome(bancoDados, tamanho);
+                break;
+            case 9:
+                salvarCSV("filosofos.csv", bancoDados, tamanho);
+                break;
+            default:
+                cout << "Opcao invalida!\n";
+                break;
         }
-
-        // Escrever no novo arquivo CSV
-        arquivoDestino << linhaModificada << endl;
     }
 
-    
-
-    // Fechar os arquivos
-    arquivoOrigem.close();
-    arquivoDestino.close();
-
+    // Liberação cuidadosa da memória dinâmica alocada antes de finalizar
+    delete[] bancoDados;
     return 0;
 }
